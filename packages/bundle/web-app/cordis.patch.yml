@@ -273,6 +273,11 @@
     - id: ui-trajectory
       name: '@deepseek-ai/dsh-client-ui-trajectory'
 
+    # Codex collaboration: the live run panel over the `codex` session
+    # projection; live actions stay model tools (codex_interrupt/continue).
+    - id: ui-codex
+      name: '@deepseek-ai/dsh-client-ui-codex'
+
 # ── the agent plane moves behind agent presets ─────────────────────────────
 #
 # Every row below composes what ONE agent contributes to the host registries:
