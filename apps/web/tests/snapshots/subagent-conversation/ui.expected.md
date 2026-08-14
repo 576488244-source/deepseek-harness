@@ -14,6 +14,8 @@
   - tablist:
     - tab "Chat" [selected]
     - tab "Trajectory"
+    - tab "Board"
+    - tab "Codex Collaboration"
 - text: Explain event sourcing in one sentence. {{clock}}
 - button "Copy":
   - img
